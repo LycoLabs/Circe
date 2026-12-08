@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Circe — Appearance Inspector</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="sigil">C</span><div><strong>Circe</strong><small>Appearance Inspector</small></div></div>
+    <div class="top-actions"><span class="readonly"><i></i> READ ONLY</span><button id="refresh">↻ Refresh</button></div>
+  </header>
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow">BAWKS · DESKTOP CONFIGURATION</p><h1>Know your environment.</h1>
+      <p class="sub">A single view of the settings shaping your desktop.</p></div>
+      <div class="updated" id="updated">Reading configuration…</div>
+    </section>
+    <section class="live-panel">
+      <div class="section-heading"><div><span class="eyebrow">LIVE VALUES</span><h2>Desktop interface</h2></div><span class="source-tag">gsettings · when available</span></div>
+      <div id="live" class="live-grid"><div class="muted">Loading live values…</div></div>
+    </section>
+    <section class="section-heading components-heading"><div><span class="eyebrow">CONFIGURATION FILES</span><h2>Appearance components</h2></div><span class="muted" id="count"></span></section>
+    <div id="sections" class="components"></div>
+    <footer><span>Circe · Local configuration inspector</span><span>Nothing is changed or written to disk.</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
